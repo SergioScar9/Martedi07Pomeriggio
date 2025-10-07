@@ -1,0 +1,14 @@
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\bin\Debug\net9.0\EsercizioPomeriggio.exe
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\bin\Debug\net9.0\EsercizioPomeriggio.deps.json
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\bin\Debug\net9.0\EsercizioPomeriggio.runtimeconfig.json
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\bin\Debug\net9.0\EsercizioPomeriggio.dll
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\bin\Debug\net9.0\EsercizioPomeriggio.pdb
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.AssemblyInfoInputs.cache
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.AssemblyInfo.cs
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.csproj.CoreCompileInputs.cache
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.dll
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\refint\EsercizioPomeriggio.dll
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.pdb
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\EsercizioPomeriggio.genruntimeconfig.cache
+C:\Users\sergi\Desktop\Martedi07Pomeriggio\EsercizioPomeriggio\obj\Debug\net9.0\ref\EsercizioPomeriggio.dll
